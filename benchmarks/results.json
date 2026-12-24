@@ -1,0 +1,1702 @@
+{
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows AMD64",
+    "build123d": "0.15.0",
+    "numpy": "2.5.5"
+  },
+  "matching": {
+    "position_tol_mm": 0.1,
+    "axis_tol_deg": 0.5,
+    "blend_tol": "1.5 x size"
+  },
+  "graph_totals": {
+    "parts": 15,
+    "faces": 329,
+    "edges": 658,
+    "convexity": {
+      "CONVEX": 478,
+      "CONCAVE": 98,
+      "TANGENT": 0,
+      "SMOOTH_CONVEX": 28,
+      "SMOOTH_CONCAVE": 54
+    }
+  },
+  "conditions": {
+    "step": {
+      "categories": {
+        "holes": {
+          "tp": 45,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "counterbores_countersinks": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "bosses": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "fillets": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "chamfers": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "pockets": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "overall": {
+        "tp": 132,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "parameter_abs_error": {
+        "counterbore_depth": {
+          "n": 8,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "counterbore_diameter": {
+          "n": 8,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "countersink_angle_deg": {
+          "n": 11,
+          "mean": 5.008680339167106e-11,
+          "max": 5.1372239795455243e-11
+        },
+        "countersink_diameter": {
+          "n": 11,
+          "mean": 2.55504708299916e-12,
+          "max": 3.886668764607748e-12
+        },
+        "depth": {
+          "n": 83,
+          "mean": 1.534943524358867e-13,
+          "max": 1.3429257705865894e-12
+        },
+        "diameter": {
+          "n": 74,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "height": {
+          "n": 10,
+          "mean": 2.234656903965515e-13,
+          "max": 8.952838470577262e-13
+        },
+        "length": {
+          "n": 15,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "radius": {
+          "n": 25,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "setback": {
+          "n": 14,
+          "mean": 2.569849095428773e-13,
+          "max": 1.3451462166358397e-12
+        },
+        "width": {
+          "n": 17,
+          "mean": 0.0,
+          "max": 0.0
+        }
+      },
+      "parts": [
+        {
+          "part": "multi_hole_plate",
+          "faces": 13,
+          "edges": 26,
+          "seam_edges": 7,
+          "surface_types": {
+            "PLANE": 6,
+            "CYLINDER": 7,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 26,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 7,
+          "matched": 7,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "blind_hole_block",
+          "faces": 18,
+          "edges": 24,
+          "seam_edges": 8,
+          "surface_types": {
+            "PLANE": 10,
+            "CYLINDER": 6,
+            "CONE": 2,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 18,
+            "CONCAVE": 6,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 6,
+          "matched": 6,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "counterbored_plate",
+          "faces": 19,
+          "edges": 30,
+          "seam_edges": 9,
+          "surface_types": {
+            "PLANE": 10,
+            "CYLINDER": 9,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 26,
+            "CONCAVE": 4,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 5,
+          "matched": 5,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "countersunk_plate",
+          "faces": 17,
+          "edges": 29,
+          "seam_edges": 11,
+          "surface_types": {
+            "PLANE": 6,
+            "CYLINDER": 6,
+            "CONE": 5,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 29,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 6,
+          "matched": 6,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "filleted_l_bracket",
+          "faces": 15,
+          "edges": 35,
+          "seam_edges": 4,
+          "surface_types": {
+            "PLANE": 8,
+            "CYLINDER": 7,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 29,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 4,
+            "SMOOTH_CONCAVE": 2
+          },
+          "true_features": 8,
+          "matched": 8,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "chamfered_bearing_housing",
+          "faces": 15,
+          "edges": 28,
+          "seam_edges": 4,
+          "surface_types": {
+            "PLANE": 11,
+            "CYLINDER": 4,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 27,
+            "CONCAVE": 1,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 7,
+          "matched": 7,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "stepped_shaft",
+          "faces": 18,
+          "edges": 26,
+          "seam_edges": 8,
+          "surface_types": {
+            "PLANE": 9,
+            "CYLINDER": 7,
+            "CONE": 2,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 14,
+            "CONCAVE": 8,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 4
+          },
+          "true_features": 7,
+          "matched": 7,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "pocketed_enclosure",
+          "faces": 35,
+          "edges": 64,
+          "seam_edges": 8,
+          "surface_types": {
+            "PLANE": 21,
+            "CYLINDER": 14,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 36,
+            "CONCAVE": 16,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 12
+          },
+          "true_features": 14,
+          "matched": 14,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "bossed_flange",
+          "faces": 14,
+          "edges": 20,
+          "seam_edges": 11,
+          "surface_types": {
+            "PLANE": 3,
+            "CYLINDER": 9,
+            "CONE": 1,
+            "SPHERE": 0,
+            "TORUS": 1,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 18,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 2
+          },
+          "true_features": 10,
+          "matched": 10,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "dual_axis_manifold",
+          "faces": 15,
+          "edges": 36,
+          "seam_edges": 7,
+          "surface_types": {
+            "PLANE": 6,
+            "CYLINDER": 9,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 28,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 8,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 8,
+          "matched": 8,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "slotted_guide_block",
+          "faces": 23,
+          "edges": 50,
+          "seam_edges": 4,
+          "surface_types": {
+            "PLANE": 17,
+            "CYLINDER": 6,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 37,
+            "CONCAVE": 9,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 4
+          },
+          "true_features": 5,
+          "matched": 5,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "motor_mount_plate",
+          "faces": 35,
+          "edges": 86,
+          "seam_edges": 9,
+          "surface_types": {
+            "PLANE": 14,
+            "CYLINDER": 17,
+            "CONE": 4,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 62,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 8,
+            "SMOOTH_CONCAVE": 16
+          },
+          "true_features": 13,
+          "matched": 13,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "clevis",
+          "faces": 15,
+          "edges": 36,
+          "seam_edges": 3,
+          "surface_types": {
+            "PLANE": 10,
+            "CYLINDER": 5,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 30,
+            "CONCAVE": 2,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 4,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 6,
+          "matched": 6,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "multi_pocket_plate",
+          "faces": 38,
+          "edges": 88,
+          "seam_edges": 2,
+          "surface_types": {
+            "PLANE": 36,
+            "CYLINDER": 2,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 50,
+            "CONCAVE": 38,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 11,
+          "matched": 11,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "fixture_base",
+          "faces": 39,
+          "edges": 80,
+          "seam_edges": 12,
+          "surface_types": {
+            "PLANE": 19,
+            "CYLINDER": 16,
+            "CONE": 3,
+            "SPHERE": 0,
+            "TORUS": 1,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 48,
+            "CONCAVE": 14,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 4,
+            "SMOOTH_CONCAVE": 14
+          },
+          "true_features": 19,
+          "matched": 19,
+          "missed": [],
+          "spurious": []
+        }
+      ]
+    },
+    "rigid": {
+      "categories": {
+        "holes": {
+          "tp": 45,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "counterbores_countersinks": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "bosses": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "fillets": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "chamfers": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "pockets": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "overall": {
+        "tp": 132,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "parameter_abs_error": {
+        "counterbore_depth": {
+          "n": 8,
+          "mean": 2.375877272697835e-14,
+          "max": 3.197442310920451e-14
+        },
+        "counterbore_diameter": {
+          "n": 8,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "countersink_angle_deg": {
+          "n": 11,
+          "mean": 5.008680339167106e-11,
+          "max": 5.1372239795455243e-11
+        },
+        "countersink_diameter": {
+          "n": 11,
+          "mean": 2.5413206892401585e-12,
+          "max": 3.884892407768348e-12
+        },
+        "depth": {
+          "n": 83,
+          "mean": 1.7136493027804585e-13,
+          "max": 1.3606893389805919e-12
+        },
+        "diameter": {
+          "n": 74,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "height": {
+          "n": 10,
+          "mean": 2.3998580900297383e-13,
+          "max": 9.166001291305292e-13
+        },
+        "length": {
+          "n": 15,
+          "mean": 2.1789977229976407e-14,
+          "max": 5.684341886080802e-14
+        },
+        "radius": {
+          "n": 25,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "setback": {
+          "n": 14,
+          "mean": 2.571752334899559e-13,
+          "max": 1.325606291402437e-12
+        },
+        "width": {
+          "n": 17,
+          "mean": 3.6363069418311007e-14,
+          "max": 8.526512829121202e-14
+        }
+      },
+      "parts": [
+        {
+          "part": "multi_hole_plate",
+          "faces": 13,
+          "edges": 26,
+          "seam_edges": 7,
+          "surface_types": {
+            "PLANE": 6,
+            "CYLINDER": 7,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 26,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 7,
+          "matched": 7,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "blind_hole_block",
+          "faces": 18,
+          "edges": 24,
+          "seam_edges": 8,
+          "surface_types": {
+            "PLANE": 10,
+            "CYLINDER": 6,
+            "CONE": 2,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 18,
+            "CONCAVE": 6,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 6,
+          "matched": 6,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "counterbored_plate",
+          "faces": 19,
+          "edges": 30,
+          "seam_edges": 9,
+          "surface_types": {
+            "PLANE": 10,
+            "CYLINDER": 9,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 26,
+            "CONCAVE": 4,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 5,
+          "matched": 5,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "countersunk_plate",
+          "faces": 17,
+          "edges": 29,
+          "seam_edges": 11,
+          "surface_types": {
+            "PLANE": 6,
+            "CYLINDER": 6,
+            "CONE": 5,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 29,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 6,
+          "matched": 6,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "filleted_l_bracket",
+          "faces": 15,
+          "edges": 35,
+          "seam_edges": 4,
+          "surface_types": {
+            "PLANE": 8,
+            "CYLINDER": 7,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 29,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 4,
+            "SMOOTH_CONCAVE": 2
+          },
+          "true_features": 8,
+          "matched": 8,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "chamfered_bearing_housing",
+          "faces": 15,
+          "edges": 28,
+          "seam_edges": 4,
+          "surface_types": {
+            "PLANE": 11,
+            "CYLINDER": 4,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 27,
+            "CONCAVE": 1,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 7,
+          "matched": 7,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "stepped_shaft",
+          "faces": 18,
+          "edges": 26,
+          "seam_edges": 8,
+          "surface_types": {
+            "PLANE": 9,
+            "CYLINDER": 7,
+            "CONE": 2,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 14,
+            "CONCAVE": 8,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 4
+          },
+          "true_features": 7,
+          "matched": 7,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "pocketed_enclosure",
+          "faces": 35,
+          "edges": 64,
+          "seam_edges": 8,
+          "surface_types": {
+            "PLANE": 21,
+            "CYLINDER": 14,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 36,
+            "CONCAVE": 16,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 12
+          },
+          "true_features": 14,
+          "matched": 14,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "bossed_flange",
+          "faces": 14,
+          "edges": 20,
+          "seam_edges": 11,
+          "surface_types": {
+            "PLANE": 3,
+            "CYLINDER": 9,
+            "CONE": 1,
+            "SPHERE": 0,
+            "TORUS": 1,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 18,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 2
+          },
+          "true_features": 10,
+          "matched": 10,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "dual_axis_manifold",
+          "faces": 15,
+          "edges": 36,
+          "seam_edges": 7,
+          "surface_types": {
+            "PLANE": 6,
+            "CYLINDER": 9,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 28,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 8,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 8,
+          "matched": 8,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "slotted_guide_block",
+          "faces": 23,
+          "edges": 50,
+          "seam_edges": 4,
+          "surface_types": {
+            "PLANE": 17,
+            "CYLINDER": 6,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 37,
+            "CONCAVE": 9,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 4
+          },
+          "true_features": 5,
+          "matched": 5,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "motor_mount_plate",
+          "faces": 35,
+          "edges": 86,
+          "seam_edges": 9,
+          "surface_types": {
+            "PLANE": 14,
+            "CYLINDER": 17,
+            "CONE": 4,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 62,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 8,
+            "SMOOTH_CONCAVE": 16
+          },
+          "true_features": 13,
+          "matched": 13,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "clevis",
+          "faces": 15,
+          "edges": 36,
+          "seam_edges": 3,
+          "surface_types": {
+            "PLANE": 10,
+            "CYLINDER": 5,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 30,
+            "CONCAVE": 2,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 4,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 6,
+          "matched": 6,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "multi_pocket_plate",
+          "faces": 38,
+          "edges": 88,
+          "seam_edges": 2,
+          "surface_types": {
+            "PLANE": 36,
+            "CYLINDER": 2,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 50,
+            "CONCAVE": 38,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 0
+          },
+          "true_features": 11,
+          "matched": 11,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "fixture_base",
+          "faces": 39,
+          "edges": 80,
+          "seam_edges": 12,
+          "surface_types": {
+            "PLANE": 19,
+            "CYLINDER": 16,
+            "CONE": 3,
+            "SPHERE": 0,
+            "TORUS": 1,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 48,
+            "CONCAVE": 14,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 4,
+            "SMOOTH_CONCAVE": 14
+          },
+          "true_features": 19,
+          "matched": 19,
+          "missed": [],
+          "spurious": []
+        }
+      ]
+    },
+    "split": {
+      "categories": {
+        "holes": {
+          "tp": 45,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "counterbores_countersinks": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "bosses": {
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "fillets": {
+          "tp": 25,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "chamfers": {
+          "tp": 14,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "pockets": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "overall": {
+        "tp": 132,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "parameter_abs_error": {
+        "counterbore_depth": {
+          "n": 8,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "counterbore_diameter": {
+          "n": 8,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "countersink_angle_deg": {
+          "n": 11,
+          "mean": 5.008680339167106e-11,
+          "max": 5.1372239795455243e-11
+        },
+        "countersink_diameter": {
+          "n": 11,
+          "mean": 2.420043963204741e-12,
+          "max": 3.886668764607748e-12
+        },
+        "depth": {
+          "n": 83,
+          "mean": 1.624831460810446e-13,
+          "max": 1.3429257705865894e-12
+        },
+        "diameter": {
+          "n": 74,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "height": {
+          "n": 10,
+          "mean": 3.531397396727698e-13,
+          "max": 9.237055564881302e-13
+        },
+        "length": {
+          "n": 15,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "radius": {
+          "n": 25,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "setback": {
+          "n": 14,
+          "mean": 1.6423370599990708e-13,
+          "max": 1.0331735467161707e-12
+        },
+        "width": {
+          "n": 17,
+          "mean": 0.0,
+          "max": 0.0
+        }
+      },
+      "parts": [
+        {
+          "part": "multi_hole_plate",
+          "faces": 20,
+          "edges": 54,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 6,
+            "CYLINDER": 14,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 40,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 14
+          },
+          "true_features": 7,
+          "matched": 7,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "blind_hole_block",
+          "faces": 26,
+          "edges": 52,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 10,
+            "CYLINDER": 12,
+            "CONE": 4,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 24,
+            "CONCAVE": 12,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 16
+          },
+          "true_features": 6,
+          "matched": 6,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "counterbored_plate",
+          "faces": 28,
+          "edges": 66,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 10,
+            "CYLINDER": 18,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 40,
+            "CONCAVE": 8,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 18
+          },
+          "true_features": 5,
+          "matched": 5,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "countersunk_plate",
+          "faces": 28,
+          "edges": 68,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 6,
+            "CYLINDER": 12,
+            "CONE": 10,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 46,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 22
+          },
+          "true_features": 6,
+          "matched": 6,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "filleted_l_bracket",
+          "faces": 19,
+          "edges": 51,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 8,
+            "CYLINDER": 11,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 37,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 4,
+            "SMOOTH_CONCAVE": 10
+          },
+          "true_features": 8,
+          "matched": 8,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "chamfered_bearing_housing",
+          "faces": 19,
+          "edges": 44,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 11,
+            "CYLINDER": 8,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 34,
+            "CONCAVE": 2,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 8
+          },
+          "true_features": 7,
+          "matched": 7,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "stepped_shaft",
+          "faces": 25,
+          "edges": 53,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 9,
+            "CYLINDER": 12,
+            "CONE": 4,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 22,
+            "CONCAVE": 12,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 15,
+            "SMOOTH_CONCAVE": 4
+          },
+          "true_features": 7,
+          "matched": 7,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "pocketed_enclosure",
+          "faces": 43,
+          "edges": 96,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 21,
+            "CYLINDER": 22,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 44,
+            "CONCAVE": 24,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 8,
+            "SMOOTH_CONCAVE": 20
+          },
+          "true_features": 14,
+          "matched": 14,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "bossed_flange",
+          "faces": 25,
+          "edges": 62,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 3,
+            "CYLINDER": 18,
+            "CONE": 2,
+            "SPHERE": 0,
+            "TORUS": 2,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 36,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 8,
+            "SMOOTH_CONCAVE": 18
+          },
+          "true_features": 10,
+          "matched": 10,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "dual_axis_manifold",
+          "faces": 20,
+          "edges": 56,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 6,
+            "CYLINDER": 14,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 36,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 8,
+            "SMOOTH_CONCAVE": 12
+          },
+          "true_features": 8,
+          "matched": 8,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "slotted_guide_block",
+          "faces": 27,
+          "edges": 66,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 17,
+            "CYLINDER": 10,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 43,
+            "CONCAVE": 11,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 12
+          },
+          "true_features": 5,
+          "matched": 5,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "motor_mount_plate",
+          "faces": 44,
+          "edges": 118,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 14,
+            "CYLINDER": 22,
+            "CONE": 8,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 76,
+            "CONCAVE": 0,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 8,
+            "SMOOTH_CONCAVE": 34
+          },
+          "true_features": 13,
+          "matched": 13,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "clevis",
+          "faces": 18,
+          "edges": 48,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 10,
+            "CYLINDER": 8,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 36,
+            "CONCAVE": 2,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 4,
+            "SMOOTH_CONCAVE": 6
+          },
+          "true_features": 6,
+          "matched": 6,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "multi_pocket_plate",
+          "faces": 40,
+          "edges": 96,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 36,
+            "CYLINDER": 4,
+            "CONE": 0,
+            "SPHERE": 0,
+            "TORUS": 0,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 52,
+            "CONCAVE": 40,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 0,
+            "SMOOTH_CONCAVE": 4
+          },
+          "true_features": 11,
+          "matched": 11,
+          "missed": [],
+          "spurious": []
+        },
+        {
+          "part": "fixture_base",
+          "faces": 51,
+          "edges": 124,
+          "seam_edges": 0,
+          "surface_types": {
+            "PLANE": 19,
+            "CYLINDER": 24,
+            "CONE": 6,
+            "SPHERE": 0,
+            "TORUS": 2,
+            "BSPLINE": 0,
+            "OTHER": 0
+          },
+          "convexity": {
+            "CONVEX": 64,
+            "CONCAVE": 16,
+            "TANGENT": 0,
+            "SMOOTH_CONVEX": 10,
+            "SMOOTH_CONCAVE": 34
+          },
+          "true_features": 19,
+          "matched": 19,
+          "missed": [],
+          "spurious": []
+        }
+      ]
+    }
+  },
+  "throughput": {
+    "extraction_by_uv_grid_size": {
+      "4": {
+        "parts_per_second": 62.35422100870139,
+        "faces_per_second": 1367.6359141241837,
+        "uv_samples_per_second": 21882.17462598694
+      },
+      "8": {
+        "parts_per_second": 40.74213702356432,
+        "faces_per_second": 893.6108720501774,
+        "uv_samples_per_second": 57191.09581121135
+      },
+      "16": {
+        "parts_per_second": 21.866207965057953,
+        "faces_per_second": 479.5988280336044,
+        "uv_samples_per_second": 122777.29997660272
+      },
+      "32": {
+        "parts_per_second": 10.813554140779795,
+        "faces_per_second": 237.17728748777017,
+        "uv_samples_per_second": 242869.54238747666
+      }
+    },
+    "extraction_including_step_read_parts_per_second": 31.086072788220932,
+    "recognition_parts_per_second": 325.9572814159362
+  },
+  "scaling": [
+    {
+      "faces": 7,
+      "edges": 14,
+      "uv_grid_size": 4,
+      "seconds": 0.005072499974630773
+    },
+    {
+      "faces": 7,
+      "edges": 14,
+      "uv_grid_size": 8,
+      "seconds": 0.007453600061126053
+    },
+    {
+      "faces": 7,
+      "edges": 14,
+      "uv_grid_size": 16,
+      "seconds": 0.015011000097729266
+    },
+    {
+      "faces": 7,
+      "edges": 14,
+      "uv_grid_size": 32,
+      "seconds": 0.022999900043942034
+    },
+    {
+      "faces": 10,
+      "edges": 20,
+      "uv_grid_size": 4,
+      "seconds": 0.009005900006741285
+    },
+    {
+      "faces": 10,
+      "edges": 20,
+      "uv_grid_size": 8,
+      "seconds": 0.01154470001347363
+    },
+    {
+      "faces": 10,
+      "edges": 20,
+      "uv_grid_size": 16,
+      "seconds": 0.014474399969913065
+    },
+    {
+      "faces": 10,
+      "edges": 20,
+      "uv_grid_size": 32,
+      "seconds": 0.035613899934105575
+    },
+    {
+      "faces": 22,
+      "edges": 44,
+      "uv_grid_size": 4,
+      "seconds": 0.022814200026914477
+    },
+    {
+      "faces": 22,
+      "edges": 44,
+      "uv_grid_size": 8,
+      "seconds": 0.030455200001597404
+    },
+    {
+      "faces": 22,
+      "edges": 44,
+      "uv_grid_size": 16,
+      "seconds": 0.053566599963232875
+    },
+    {
+      "faces": 22,
+      "edges": 44,
+      "uv_grid_size": 32,
+      "seconds": 0.08183619996998459
+    },
+    {
+      "faces": 70,
+      "edges": 140,
+      "uv_grid_size": 4,
+      "seconds": 0.044845699914731085
+    },
+    {
+      "faces": 70,
+      "edges": 140,
+      "uv_grid_size": 8,
+      "seconds": 0.05839989997912198
+    },
+    {
+      "faces": 70,
+      "edges": 140,
+      "uv_grid_size": 16,
+      "seconds": 0.10291120002511889
+    },
+    {
+      "faces": 70,
+      "edges": 140,
+      "uv_grid_size": 32,
+      "seconds": 0.28037279995623976
+    },
+    {
+      "faces": 262,
+      "edges": 524,
+      "uv_grid_size": 4,
+      "seconds": 0.1662979000248015
+    },
+    {
+      "faces": 262,
+      "edges": 524,
+      "uv_grid_size": 8,
+      "seconds": 0.21975809999275953
+    },
+    {
+      "faces": 262,
+      "edges": 524,
+      "uv_grid_size": 16,
+      "seconds": 0.41811710002366453
+    },
+    {
+      "faces": 262,
+      "edges": 524,
+      "uv_grid_size": 32,
+      "seconds": 1.0243944999529049
+    }
+  ]
+}
